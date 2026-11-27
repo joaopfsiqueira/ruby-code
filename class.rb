@@ -6,12 +6,18 @@ class Square
   end
 
   ## getter
+  def side_length
+    return @side_length
+  end
+
+  ## area
   def area
     return @side_length * @side_length
   end
 
-  def area=(new_area)
-    @side_length = Math.sqrt(new_area)
+ ## setter
+  def side=(new_side_length)
+    @side_length = new_side_length
   end
 
   def perimeter
