@@ -7,7 +7,7 @@ class Square
 
   ## getter
   def area
-    @side_length * @side_length
+    return @side_length * @side_length
   end
 
   def area=(new_area)
@@ -15,7 +15,7 @@ class Square
   end
 
   def perimeter
-    4 * @side_length
+    return 4 * @side_length
   end
 end
 
